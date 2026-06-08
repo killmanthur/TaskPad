@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / build (PyInstaller)
+build/
+dist/
+*.spec.bak
+*.manifest
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Banco de dados / dados locais do usuário
+*.db
+*.sqlite
+*.sqlite3
+agenda.db
+
+# Segredos / configuração local
+.env
+.env.*
+*.local
+
+# IDE / editores
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Ferramentas internas (Claude Code)
+.claude/
+.planning/
