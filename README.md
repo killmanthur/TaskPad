@@ -47,12 +47,8 @@ Python 3.10+ é necessário.
 ## Esqueci minha senha
 
 No login há o link "Esqueci minha senha". Informe o usuário, a **senha
-mestra de administração** e uma nova senha. A senha mestra padrão é
-`q1w2e3r45t` (definida em `utils/auth_constants.py`).
-
-> ⚠ A senha mestra está **hardcoded** no código-fonte. Decompilação
-> revela a constante. Para trocá-la, edite `_MASTER_PLAIN` em
-> `utils/auth_constants.py` e recompile/redistribua.
+mestra de administração** e uma nova senha. A senha mestra é fornecida
+pelo responsável pela instalação do TaskPad.
 
 ## Backup
 
